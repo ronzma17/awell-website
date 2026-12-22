@@ -5,6 +5,7 @@ Shared with the company's permission. This is a portfolio copy, not the official
 
 - **Live demo:** https://ronzma17.github.io/awell-website/
 - **Official site:** https://www.awellus.com
+- **Archived official site (Dec 22, 2026):** https://web.archive.org/web/20261222192150/https://www.awellus.com/
 
 ## Highlights
 
